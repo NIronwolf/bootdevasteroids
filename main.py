@@ -25,10 +25,10 @@ def main():
     Player.containers = (updatable, drawable)
     Shot.containers = (updatable, drawable, shots)
     Asteroid.containers = (updatable, drawable, asteroids)
-    AsteroidField.containers = (updatable)
+    AsteroidField.containers = (updatable,)
 
     player = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
-    field = AsteroidField()
+    AsteroidField()
 
     while True:
         log_state()
